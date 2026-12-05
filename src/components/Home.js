@@ -8,14 +8,14 @@ import awsPractitioner from '../assets/aws-practitioner.png';
 import awsSAA from '../assets/aws-saa.png';
 import awsDVA from '../assets/aws-dva.png';
 import isc2CC from '../assets/isc2CC.png';
-import githubFoundation from '../assets/githubFoundation.png';
+import nvidiaAI from '../assets/nvidia-ai-model-app-dev.png';
 
 const certifications = [
   { src: awsPractitioner, alt: 'AWS Cloud Practitioner', href: 'https://www.credly.com/badges/0b298bc1-6a33-45f2-9882-18abf4f931fc/public_url' },
   { src: awsSAA, alt: 'AWS Solutions Architect Associate', href: 'https://www.credly.com/badges/a3f78562-dc4d-4cfd-8ad6-353e1c2c7e18/public_url' },
   { src: awsDVA, alt: 'AWS Developer Associate', href: 'https://www.credly.com/badges/3d8c0290-02a1-4998-b922-5c0b74e1b819/public_url' },
   { src: isc2CC, alt: 'ISC2 Certified in Cybersecurity', href: 'https://www.credly.com/users/vishal-junghare' },
-  { src: githubFoundation, alt: 'GitHub Foundations', href: 'https://learn.microsoft.com/en-us/users/vishaljunghare-1428/credentials/e69e282efd095b2a?ref=https%3A%2F%2Fwww.credly.com%2F' },
+  { src: nvidiaAI, alt: 'NVIDIA-Certified Associate: AI Model & Application Development', href: 'https://credential.nvidia.com/2cd2eb19-e5bd-47e6-8c1e-6b3ec9d514fb#acc.45WlwU08' },
 ];
 
 const Home = ({ onOpenResume, onOpenCommandPalette }) => (
